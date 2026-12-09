@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# data and pretrained models placed next to the entry scripts
+src/MMSD2.0dataset/
+src/MMSD2.0-main/
+src/qwen_path/
+
+# run artifacts
+output_dir/
+wandb/
